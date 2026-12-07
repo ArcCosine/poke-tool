@@ -1660,6 +1660,126 @@
     }
   },
   {
+    "id": 760,
+    "name": {
+      "ja": "ラティアスナイト",
+      "en": "Latiasite",
+      "ko": "라티아스나이트",
+      "zh-Hant": "拉帝亞斯進化石",
+      "zh-Hans": "拉帝亚斯进化石"
+    }
+  },
+  {
+    "id": 761,
+    "name": {
+      "ja": "ラティオスナイト",
+      "en": "Latiosite",
+      "ko": "라티오스나이트",
+      "zh-Hant": "拉帝歐斯進化石",
+      "zh-Hans": "拉帝欧斯进化石"
+    }
+  },
+  {
+    "id": 2241,
+    "name": {
+      "ja": "ヒードラナイト",
+      "en": "Heatranite",
+      "ko": "히드런나이트",
+      "zh-Hant": "席多藍恩進化石",
+      "zh-Hans": "席多蓝恩进化石"
+    }
+  },
+  {
+    "id": 2276,
+    "name": {
+      "ja": "シャリタツナイト",
+      "en": "Tatsugirinite",
+      "ko": "싸리용나이트",
+      "zh-Hant": "米立龍進化石",
+      "zh-Hans": "米立龙进化石"
+    }
+  },
+  {
+    "id": 197,
+    "name": {
+      "ja": "こだわりハチマキ",
+      "en": "Choice Band",
+      "ko": "구애머리띠",
+      "zh-Hant": "講究頭帶",
+      "zh-Hans": "讲究头带"
+    }
+  },
+  {
+    "id": 249,
+    "name": {
+      "ja": "どくどくだま",
+      "en": "Toxic Orb",
+      "ko": "맹독구슬",
+      "zh-Hant": "劇毒寶珠",
+      "zh-Hans": "剧毒宝珠"
+    }
+  },
+  {
+    "id": 250,
+    "name": {
+      "ja": "かえんだま",
+      "en": "Flame Orb",
+      "ko": "화염구슬",
+      "zh-Hant": "火焰寶珠",
+      "zh-Hans": "火焰宝珠"
+    }
+  },
+  {
+    "id": 274,
+    "name": {
+      "ja": "こだわりメガネ",
+      "en": "Choice Specs",
+      "ko": "구애안경",
+      "zh-Hant": "講究眼鏡",
+      "zh-Hans": "讲究眼镜"
+    }
+  },
+  {
+    "id": 682,
+    "name": {
+      "ja": "じゃくてんほけん",
+      "en": "Weakness Policy",
+      "ko": "약점보험",
+      "zh-Hant": "弱點保險",
+      "zh-Hans": "弱点保险"
+    }
+  },
+  {
+    "id": 683,
+    "name": {
+      "ja": "とつげきチョッキ",
+      "en": "Assault Vest",
+      "ko": "돌격조끼",
+      "zh-Hant": "突擊背心",
+      "zh-Hans": "突击背心"
+    }
+  },
+  {
+    "id": 883,
+    "name": {
+      "ja": "ビビリだま",
+      "en": "Adrenaline Orb",
+      "ko": "주눅구슬",
+      "zh-Hant": "膽怯球",
+      "zh-Hans": "胆怯球"
+    }
+  },
+  {
+    "id": 1699,
+    "name": {
+      "ja": "ものまねハーブ",
+      "en": "Mirror Herb",
+      "ko": "흉내허브",
+      "zh-Hant": "模仿香草",
+      "zh-Hans": "模仿香草"
+    }
+  },
+  {
     "id": 99999,
     "name": {
       "ja": "なし",

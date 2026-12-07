@@ -39,7 +39,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -174,7 +175,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -303,7 +305,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -472,7 +475,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -615,7 +619,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -764,7 +769,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -922,7 +928,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -1068,7 +1075,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -1199,7 +1207,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -1330,7 +1339,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       13,
@@ -1433,7 +1443,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       13,
@@ -1535,7 +1546,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       20,
@@ -1682,7 +1694,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -1835,7 +1848,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -1955,7 +1969,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -2108,7 +2123,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -2252,7 +2268,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       9,
@@ -2354,7 +2371,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       9,
@@ -2471,7 +2489,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -2673,7 +2692,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -2808,7 +2828,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -2951,7 +2972,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -3090,7 +3112,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -3227,7 +3250,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -3372,7 +3396,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -3498,7 +3523,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -3647,7 +3673,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -3791,7 +3818,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       2,
@@ -3945,7 +3973,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -4073,7 +4102,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -4184,7 +4214,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -4359,7 +4390,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -4523,7 +4555,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -4672,7 +4705,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -4835,7 +4869,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -4991,7 +5026,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -5150,7 +5186,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       4,
@@ -5306,7 +5343,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -5447,7 +5485,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       38,
@@ -5560,7 +5599,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       11,
@@ -5689,7 +5729,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       11,
@@ -5819,7 +5860,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       23,
@@ -5966,7 +6008,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       24,
@@ -6073,7 +6116,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       24,
@@ -6185,7 +6229,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       24,
@@ -6289,7 +6334,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       20,
@@ -6430,7 +6476,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       20,
@@ -6561,7 +6608,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       144
@@ -6606,7 +6654,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -6751,7 +6800,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -6895,7 +6945,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -7044,7 +7095,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       13,
@@ -7180,7 +7232,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       17,
@@ -7316,7 +7369,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -7498,7 +7552,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -7675,7 +7730,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -7802,7 +7858,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -7936,7 +7993,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -8041,7 +8099,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -8197,7 +8256,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -8322,7 +8382,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -8479,7 +8540,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -8613,7 +8675,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -8744,7 +8807,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -8886,7 +8950,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -9029,7 +9094,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -9187,7 +9253,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -9323,7 +9390,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -9473,7 +9541,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -9627,7 +9696,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -9816,7 +9886,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -9974,7 +10045,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -10127,7 +10199,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       15,
@@ -10265,7 +10338,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       15,
@@ -10407,7 +10481,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -10557,7 +10632,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -10678,7 +10754,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       13,
@@ -10814,7 +10891,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       13,
@@ -10951,7 +11029,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -11089,7 +11168,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -11234,7 +11314,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -11362,7 +11443,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -11465,7 +11547,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -11601,7 +11684,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       34,
@@ -11734,7 +11818,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -11906,7 +11991,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -12064,7 +12150,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -12224,7 +12311,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -12373,7 +12461,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -12532,7 +12621,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -12684,7 +12774,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -12840,7 +12931,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -12994,7 +13086,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       17,
@@ -13134,7 +13227,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -13292,7 +13386,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -13450,7 +13545,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -13626,7 +13722,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -13799,7 +13896,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -13945,7 +14043,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -14098,7 +14197,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -14259,7 +14359,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -14417,7 +14518,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -14573,7 +14675,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -14728,7 +14831,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -14840,7 +14944,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -14952,7 +15057,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       36,
@@ -15075,7 +15181,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       37,
@@ -15204,7 +15311,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -15340,7 +15448,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -15481,7 +15590,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -15614,7 +15724,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       19,
@@ -15753,7 +15864,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       19,
@@ -15896,7 +16008,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       20,
@@ -16023,7 +16136,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -16146,7 +16260,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -16280,7 +16395,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -16402,7 +16518,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       20,
@@ -16548,7 +16665,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       35,
@@ -16664,7 +16782,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       10,
@@ -16817,7 +16936,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       10,
@@ -16960,7 +17080,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       10,
@@ -17127,7 +17248,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -17246,7 +17368,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -17362,7 +17485,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -17502,7 +17626,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -17639,7 +17764,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -17790,7 +17916,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -17961,7 +18088,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -18123,7 +18251,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       16,
@@ -18229,7 +18358,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       18,
@@ -18323,7 +18453,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -18454,7 +18585,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -18574,7 +18706,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -18725,7 +18858,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -18865,7 +18999,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -19018,7 +19153,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -19169,7 +19305,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       34,
@@ -19300,7 +19437,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -19432,7 +19570,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -19549,7 +19688,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -19695,7 +19835,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -19852,7 +19993,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -19993,7 +20135,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -20156,7 +20299,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       18,
@@ -20282,7 +20426,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -20442,7 +20587,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -20578,7 +20724,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -20711,7 +20858,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -20878,7 +21026,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -21050,7 +21199,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -21189,7 +21339,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -21334,7 +21485,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       12,
@@ -21498,7 +21650,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -21641,7 +21794,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -21830,7 +21984,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -22013,7 +22168,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -22151,7 +22307,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -22257,7 +22414,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       84,
@@ -22367,7 +22525,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -22499,7 +22658,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -22644,7 +22804,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -22767,7 +22928,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -22908,7 +23070,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -23037,7 +23200,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -23172,7 +23336,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -23303,7 +23468,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       15,
@@ -23424,7 +23590,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -23549,7 +23716,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -23678,7 +23846,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       60,
@@ -23804,7 +23973,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       10,
@@ -23917,7 +24087,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -24021,7 +24192,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -24167,7 +24339,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -24325,7 +24498,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -24462,7 +24636,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -24577,7 +24752,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -24682,7 +24858,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       16,
@@ -24805,7 +24982,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -24965,7 +25143,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -25111,7 +25290,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -25230,7 +25410,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       50,
@@ -25363,7 +25544,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -25471,7 +25653,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -25607,7 +25790,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       10,
@@ -25740,7 +25924,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -25891,7 +26076,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       54,
@@ -25993,7 +26179,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       15,
@@ -26097,7 +26284,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -26235,7 +26423,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -26362,7 +26551,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       52,
@@ -26475,7 +26665,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       53,
@@ -26580,7 +26771,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -26734,7 +26926,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -26846,7 +27039,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       20,
@@ -26955,7 +27149,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -27100,7 +27295,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -27216,7 +27412,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       19,
@@ -27367,7 +27564,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       16,
@@ -27491,7 +27689,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       9,
@@ -27648,7 +27847,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       9,
@@ -27780,7 +27980,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -27924,7 +28125,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -28041,7 +28243,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -28174,7 +28377,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -28290,7 +28494,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       3,
@@ -28425,7 +28630,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       13,
@@ -28550,7 +28756,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       16,
@@ -28671,7 +28878,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -28781,7 +28989,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       34,
@@ -28874,7 +29083,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       22,
@@ -28979,7 +29189,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       63,
@@ -29064,7 +29275,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       63,
@@ -29189,7 +29401,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       2,
@@ -29346,7 +29559,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       28,
@@ -29462,7 +29676,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -29591,7 +29806,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       63,
@@ -29687,7 +29903,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       63,
@@ -29781,7 +29998,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -29892,7 +30110,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       50,
@@ -30007,7 +30226,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -30120,7 +30340,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       15,
@@ -30251,7 +30472,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       35,
@@ -30370,7 +30592,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       10,
@@ -30511,7 +30734,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -30633,7 +30857,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -30745,7 +30970,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       56,
@@ -30834,7 +31060,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       11,
@@ -30960,7 +31187,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -31088,7 +31316,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       23,
@@ -31214,7 +31443,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       34,
@@ -31343,7 +31573,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -31481,7 +31712,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       2,
@@ -31628,7 +31860,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -31754,7 +31987,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       9,
@@ -31880,7 +32114,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -32022,7 +32257,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -32139,7 +32375,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       15,
@@ -32257,7 +32494,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       15,
@@ -32409,7 +32647,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       50,
@@ -32542,7 +32781,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -32670,7 +32910,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -32783,7 +33024,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       13,
@@ -32916,7 +33158,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -33069,7 +33312,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -33196,7 +33440,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -33347,7 +33592,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -33487,7 +33733,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -33610,7 +33857,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -33736,7 +33984,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -33850,7 +34099,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -33979,7 +34229,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       34,
@@ -34106,7 +34357,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       23,
@@ -34214,7 +34466,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -34329,7 +34582,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -34474,7 +34728,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       3,
@@ -34604,7 +34859,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -34739,7 +34995,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -34868,7 +35125,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       10,
@@ -35008,7 +35266,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       13,
@@ -35139,7 +35398,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       18,
@@ -35257,7 +35517,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -35416,7 +35677,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       19,
@@ -35537,7 +35799,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       17,
@@ -35642,7 +35905,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       23,
@@ -35754,7 +36018,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       21,
@@ -35854,7 +36119,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       60,
@@ -35960,7 +36226,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -36080,7 +36347,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -36208,7 +36476,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -36347,7 +36616,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       21,
@@ -36464,7 +36734,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -36562,7 +36833,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -36657,7 +36929,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -36746,7 +37019,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       9,
@@ -36872,7 +37146,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       19,
@@ -36996,7 +37271,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       23,
@@ -37119,7 +37395,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -37235,7 +37512,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -37342,7 +37620,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -37465,7 +37744,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -37577,7 +37857,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       9,
@@ -37698,7 +37979,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -37808,7 +38090,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -37928,7 +38211,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -38034,7 +38318,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -38139,7 +38424,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       36,
@@ -38246,7 +38532,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -38359,7 +38646,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -38456,7 +38744,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -38549,7 +38838,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       44,
@@ -38648,7 +38938,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       34,
@@ -38765,7 +39056,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -38856,7 +39148,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       8,
@@ -38966,7 +39259,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -39055,7 +39349,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       63,
@@ -39142,7 +39437,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       63,
@@ -39231,7 +39527,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -39341,7 +39638,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -39475,7 +39773,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       23,
@@ -39606,7 +39905,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       10,
@@ -39704,7 +40004,8 @@
     ],
     "regulations": [
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       9,
@@ -39796,7 +40097,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       63,
@@ -39889,7 +40191,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -40000,7 +40303,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       34,
@@ -40097,7 +40401,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       84,
@@ -40202,7 +40507,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       56,
@@ -40307,7 +40613,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       59,
@@ -40412,7 +40719,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       84,
@@ -40517,7 +40825,8 @@
     "regulations": [
       "M-A",
       "M-B",
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       84,
@@ -40634,7 +40943,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -40836,7 +41146,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -40996,7 +41307,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       13,
@@ -41141,7 +41453,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -41318,7 +41631,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -41451,7 +41765,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       15,
@@ -41587,7 +41902,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       22,
@@ -41698,7 +42014,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -41807,7 +42124,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -41932,7 +42250,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -42052,7 +42371,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       1,
@@ -42175,7 +42495,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       39,
@@ -42271,7 +42592,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -42393,7 +42715,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -42492,7 +42815,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -42612,7 +42936,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -42698,7 +43023,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       31,
@@ -42808,7 +43134,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -42915,7 +43242,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       7,
@@ -43029,7 +43357,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       33,
@@ -43128,7 +43457,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       19,
@@ -43224,7 +43554,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       29,
@@ -43317,7 +43648,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -43419,7 +43751,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -43552,7 +43885,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       15,
@@ -43667,7 +44001,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       5,
@@ -43798,7 +44133,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       6,
@@ -43906,7 +44242,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       19,
@@ -44003,7 +44340,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       19,
@@ -44100,7 +44438,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       19,
@@ -44183,7 +44522,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -44286,7 +44626,8 @@
       }
     ],
     "regulations": [
-      "M-C"
+      "M-C",
+      "M-D"
     ],
     "learnable_moves": [
       14,
@@ -44342,6 +44683,3375 @@
       862,
       883,
       913
+    ]
+  },
+  {
+    "id": 326,
+    "name": {
+      "ja": "ブーピッグ",
+      "en": "Grumpig",
+      "ko": "피그킹",
+      "zh-Hant": "噗噗豬",
+      "zh-Hans": "噗噗猪"
+    },
+    "types": [
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 45,
+      "defense": 65,
+      "sp_attack": 90,
+      "sp_defense": 110,
+      "speed": 80
+    },
+    "abilities": [
+      {
+        "ja": "あついしぼう",
+        "en": "Thick Fat",
+        "ko": "두꺼운지방",
+        "zh-Hant": "厚脂肪",
+        "zh-Hans": "厚脂肪"
+      },
+      {
+        "ja": "マイペース",
+        "en": "Own Tempo",
+        "ko": "마이페이스",
+        "zh-Hant": "我行我素",
+        "zh-Hans": "我行我素"
+      },
+      {
+        "ja": "くいしんぼう",
+        "en": "Gluttony",
+        "ko": "먹보",
+        "zh-Hant": "貪吃鬼",
+        "zh-Hans": "贪吃鬼"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      18,
+      25,
+      29,
+      34,
+      36,
+      38,
+      45,
+      60,
+      63,
+      67,
+      68,
+      69,
+      86,
+      91,
+      92,
+      93,
+      94,
+      95,
+      101,
+      102,
+      104,
+      109,
+      113,
+      115,
+      118,
+      129,
+      133,
+      138,
+      148,
+      149,
+      150,
+      156,
+      164,
+      168,
+      173,
+      182,
+      189,
+      196,
+      203,
+      207,
+      213,
+      214,
+      215,
+      216,
+      218,
+      223,
+      227,
+      231,
+      237,
+      240,
+      241,
+      244,
+      247,
+      248,
+      253,
+      259,
+      263,
+      264,
+      269,
+      270,
+      271,
+      272,
+      277,
+      278,
+      280,
+      283,
+      285,
+      286,
+      289,
+      290,
+      298,
+      304,
+      316,
+      324,
+      325,
+      340,
+      341,
+      343,
+      347,
+      351,
+      363,
+      371,
+      374,
+      377,
+      402,
+      408,
+      409,
+      411,
+      412,
+      414,
+      416,
+      417,
+      428,
+      430,
+      433,
+      445,
+      447,
+      451,
+      466,
+      473,
+      477,
+      490,
+      496,
+      500,
+      502,
+      523,
+      555,
+      562,
+      590,
+      605,
+      612,
+      673,
+      678,
+      679,
+      707,
+      776,
+      797,
+      851,
+      883,
+      885,
+      886,
+      917
+    ]
+  },
+  {
+    "id": 330,
+    "name": {
+      "ja": "フライゴン",
+      "en": "Flygon",
+      "ko": "플라이곤",
+      "zh-Hant": "沙漠蜻蜓",
+      "zh-Hans": "沙漠蜻蜓"
+    },
+    "types": [
+      "ground",
+      "dragon"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 80,
+      "sp_attack": 80,
+      "sp_defense": 80,
+      "speed": 100
+    },
+    "abilities": [
+      {
+        "ja": "ふゆう",
+        "en": "Levitate",
+        "ko": "부유",
+        "zh-Hant": "飄浮",
+        "zh-Hans": "飘浮"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      5,
+      7,
+      9,
+      19,
+      25,
+      28,
+      29,
+      34,
+      36,
+      38,
+      44,
+      48,
+      49,
+      53,
+      63,
+      70,
+      76,
+      83,
+      89,
+      90,
+      91,
+      92,
+      97,
+      102,
+      103,
+      104,
+      116,
+      117,
+      126,
+      129,
+      156,
+      157,
+      164,
+      173,
+      182,
+      185,
+      189,
+      200,
+      201,
+      202,
+      203,
+      207,
+      210,
+      211,
+      213,
+      214,
+      216,
+      218,
+      225,
+      231,
+      237,
+      239,
+      241,
+      242,
+      249,
+      253,
+      257,
+      263,
+      270,
+      276,
+      290,
+      310,
+      314,
+      317,
+      318,
+      324,
+      328,
+      332,
+      337,
+      341,
+      349,
+      355,
+      363,
+      364,
+      366,
+      369,
+      403,
+      405,
+      406,
+      407,
+      410,
+      414,
+      416,
+      432,
+      434,
+      444,
+      445,
+      446,
+      450,
+      466,
+      468,
+      496,
+      510,
+      522,
+      523,
+      525,
+      586,
+      590,
+      612,
+      673,
+      675,
+      693,
+      784,
+      799,
+      814,
+      815,
+      851,
+      913,
+      914,
+      917
+    ]
+  },
+  {
+    "id": 335,
+    "name": {
+      "ja": "ザングース",
+      "en": "Zangoose",
+      "ko": "쟝고",
+      "zh-Hant": "貓鼬斬",
+      "zh-Hans": "猫鼬斩"
+    },
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 73,
+      "attack": 115,
+      "defense": 60,
+      "sp_attack": 60,
+      "sp_defense": 60,
+      "speed": 90
+    },
+    "abilities": [
+      {
+        "ja": "めんえき",
+        "en": "Immunity",
+        "ko": "면역",
+        "zh-Hant": "免疫",
+        "zh-Hans": "免疫"
+      },
+      {
+        "ja": "どくぼうそう",
+        "en": "Toxic Boost",
+        "ko": "독폭주",
+        "zh-Hant": "中毒激升",
+        "zh-Hans": "中毒激升"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      13,
+      14,
+      24,
+      25,
+      29,
+      33,
+      34,
+      36,
+      38,
+      43,
+      46,
+      50,
+      53,
+      57,
+      58,
+      59,
+      63,
+      67,
+      68,
+      69,
+      70,
+      76,
+      85,
+      86,
+      87,
+      91,
+      92,
+      97,
+      98,
+      102,
+      104,
+      111,
+      126,
+      129,
+      130,
+      154,
+      156,
+      157,
+      163,
+      164,
+      168,
+      173,
+      174,
+      175,
+      179,
+      182,
+      187,
+      189,
+      196,
+      197,
+      202,
+      203,
+      205,
+      206,
+      207,
+      210,
+      213,
+      214,
+      216,
+      218,
+      223,
+      226,
+      228,
+      231,
+      232,
+      237,
+      240,
+      241,
+      247,
+      249,
+      252,
+      263,
+      264,
+      269,
+      270,
+      279,
+      280,
+      282,
+      283,
+      287,
+      290,
+      306,
+      317,
+      332,
+      351,
+      352,
+      363,
+      364,
+      370,
+      371,
+      373,
+      374,
+      387,
+      396,
+      398,
+      400,
+      402,
+      404,
+      411,
+      415,
+      416,
+      421,
+      428,
+      431,
+      441,
+      445,
+      447,
+      458,
+      468,
+      490,
+      496,
+      501,
+      510,
+      514,
+      515,
+      526,
+      590,
+      612,
+      675,
+      681,
+      851,
+      918
+    ]
+  },
+  {
+    "id": 336,
+    "name": {
+      "ja": "ハブネーク",
+      "en": "Seviper",
+      "ko": "세비퍼",
+      "zh-Hant": "飯匙蛇",
+      "zh-Hans": "饭匙蛇"
+    },
+    "types": [
+      "poison"
+    ],
+    "base_stats": {
+      "hp": 73,
+      "attack": 100,
+      "defense": 60,
+      "sp_attack": 100,
+      "sp_defense": 60,
+      "speed": 65
+    },
+    "abilities": [
+      {
+        "ja": "だっぴ",
+        "en": "Shed Skin",
+        "ko": "탈피",
+        "zh-Hant": "蛻皮",
+        "zh-Hans": "蜕皮"
+      },
+      {
+        "ja": "すりぬけ",
+        "en": "Infiltrator",
+        "ko": "틈새포착",
+        "zh-Hant": "穿透",
+        "zh-Hans": "穿透"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      14,
+      20,
+      29,
+      34,
+      35,
+      36,
+      38,
+      43,
+      44,
+      53,
+      63,
+      70,
+      89,
+      91,
+      92,
+      102,
+      103,
+      104,
+      114,
+      122,
+      129,
+      137,
+      156,
+      164,
+      168,
+      173,
+      174,
+      179,
+      182,
+      184,
+      188,
+      189,
+      202,
+      203,
+      207,
+      210,
+      213,
+      214,
+      216,
+      218,
+      231,
+      237,
+      240,
+      241,
+      242,
+      249,
+      254,
+      255,
+      256,
+      263,
+      269,
+      270,
+      280,
+      282,
+      283,
+      289,
+      290,
+      305,
+      342,
+      363,
+      364,
+      371,
+      372,
+      378,
+      380,
+      386,
+      389,
+      398,
+      399,
+      400,
+      401,
+      402,
+      404,
+      406,
+      415,
+      416,
+      422,
+      423,
+      424,
+      428,
+      441,
+      442,
+      445,
+      474,
+      482,
+      489,
+      491,
+      496,
+      514,
+      515,
+      523,
+      525,
+      555,
+      562,
+      590,
+      599,
+      611,
+      675,
+      693,
+      706,
+      784,
+      799,
+      806,
+      808,
+      851,
+      884,
+      885
+    ]
+  },
+  {
+    "id": 352,
+    "name": {
+      "ja": "カクレオン",
+      "en": "Kecleon",
+      "ko": "켈리몬",
+      "zh-Hant": "變隱龍",
+      "zh-Hans": "变隐龙"
+    },
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 70,
+      "sp_attack": 60,
+      "sp_defense": 120,
+      "speed": 40
+    },
+    "abilities": [
+      {
+        "ja": "へんしょく",
+        "en": "Color Change",
+        "ko": "변색",
+        "zh-Hant": "變色",
+        "zh-Hans": "变色"
+      },
+      {
+        "ja": "へんげんじざい",
+        "en": "Protean",
+        "ko": "변환자재",
+        "zh-Hant": "變幻自如",
+        "zh-Hans": "变幻自如"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      5,
+      7,
+      8,
+      9,
+      10,
+      15,
+      20,
+      25,
+      29,
+      34,
+      38,
+      39,
+      50,
+      53,
+      58,
+      59,
+      60,
+      67,
+      68,
+      69,
+      70,
+      76,
+      85,
+      86,
+      87,
+      91,
+      92,
+      102,
+      103,
+      104,
+      105,
+      111,
+      118,
+      122,
+      126,
+      129,
+      146,
+      148,
+      154,
+      156,
+      157,
+      160,
+      163,
+      164,
+      168,
+      173,
+      176,
+      182,
+      185,
+      189,
+      196,
+      197,
+      203,
+      205,
+      207,
+      210,
+      213,
+      214,
+      216,
+      218,
+      223,
+      231,
+      237,
+      240,
+      241,
+      244,
+      246,
+      247,
+      249,
+      252,
+      263,
+      264,
+      271,
+      272,
+      277,
+      278,
+      280,
+      282,
+      285,
+      289,
+      290,
+      293,
+      310,
+      317,
+      332,
+      351,
+      352,
+      363,
+      364,
+      374,
+      387,
+      389,
+      401,
+      409,
+      416,
+      417,
+      421,
+      425,
+      433,
+      438,
+      445,
+      446,
+      447,
+      451,
+      468,
+      472,
+      485,
+      492,
+      495,
+      496,
+      510,
+      514,
+      526,
+      590,
+      612,
+      660,
+      799,
+      880
+    ]
+  },
+  {
+    "id": 377,
+    "name": {
+      "ja": "レジロック",
+      "en": "Regirock",
+      "ko": "레지락",
+      "zh-Hant": "雷吉洛克",
+      "zh-Hans": "雷吉洛克"
+    },
+    "types": [
+      "rock"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 200,
+      "sp_attack": 50,
+      "sp_defense": 100,
+      "speed": 50
+    },
+    "abilities": [
+      {
+        "ja": "クリアボディ",
+        "en": "Clear Body",
+        "ko": "클리어바디",
+        "zh-Hant": "恆淨之軀",
+        "zh-Hans": "恒净之躯"
+      },
+      {
+        "ja": "がんじょう",
+        "en": "Sturdy",
+        "ko": "옹골참",
+        "zh-Hant": "結實",
+        "zh-Hans": "结实"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      5,
+      7,
+      8,
+      9,
+      23,
+      25,
+      29,
+      34,
+      36,
+      38,
+      63,
+      68,
+      69,
+      70,
+      85,
+      86,
+      87,
+      88,
+      89,
+      91,
+      92,
+      102,
+      104,
+      111,
+      120,
+      153,
+      156,
+      157,
+      164,
+      173,
+      174,
+      182,
+      189,
+      192,
+      199,
+      201,
+      203,
+      205,
+      207,
+      214,
+      216,
+      218,
+      219,
+      223,
+      237,
+      241,
+      244,
+      246,
+      249,
+      263,
+      264,
+      276,
+      280,
+      290,
+      317,
+      328,
+      334,
+      335,
+      350,
+      351,
+      356,
+      359,
+      363,
+      374,
+      397,
+      408,
+      409,
+      411,
+      414,
+      416,
+      430,
+      431,
+      442,
+      444,
+      446,
+      451,
+      479,
+      484,
+      496,
+      523,
+      590,
+      612,
+      707,
+      776,
+      800,
+      851,
+      912
+    ]
+  },
+  {
+    "id": 378,
+    "name": {
+      "ja": "レジアイス",
+      "en": "Regice",
+      "ko": "레지아이스",
+      "zh-Hant": "雷吉艾斯",
+      "zh-Hans": "雷吉艾斯"
+    },
+    "types": [
+      "ice"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 50,
+      "defense": 100,
+      "sp_attack": 100,
+      "sp_defense": 200,
+      "speed": 50
+    },
+    "abilities": [
+      {
+        "ja": "クリアボディ",
+        "en": "Clear Body",
+        "ko": "클리어바디",
+        "zh-Hant": "恆淨之軀",
+        "zh-Hans": "恒净之躯"
+      },
+      {
+        "ja": "アイスボディ",
+        "en": "Ice Body",
+        "ko": "아이스바디",
+        "zh-Hant": "冰凍之軀",
+        "zh-Hans": "冰冻之躯"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      5,
+      8,
+      9,
+      23,
+      25,
+      29,
+      34,
+      38,
+      58,
+      59,
+      63,
+      68,
+      69,
+      70,
+      85,
+      86,
+      87,
+      89,
+      92,
+      102,
+      104,
+      111,
+      120,
+      133,
+      153,
+      156,
+      157,
+      164,
+      173,
+      174,
+      182,
+      189,
+      192,
+      196,
+      199,
+      203,
+      205,
+      207,
+      214,
+      216,
+      218,
+      219,
+      223,
+      237,
+      240,
+      244,
+      246,
+      249,
+      258,
+      263,
+      264,
+      276,
+      280,
+      290,
+      317,
+      324,
+      333,
+      335,
+      351,
+      356,
+      359,
+      363,
+      374,
+      397,
+      411,
+      416,
+      419,
+      430,
+      431,
+      442,
+      451,
+      484,
+      496,
+      523,
+      524,
+      590,
+      612,
+      694,
+      707,
+      776,
+      851,
+      861,
+      883
+    ]
+  },
+  {
+    "id": 379,
+    "name": {
+      "ja": "レジスチル",
+      "en": "Registeel",
+      "ko": "레지스틸",
+      "zh-Hant": "雷吉斯奇魯",
+      "zh-Hans": "雷吉斯奇鲁"
+    },
+    "types": [
+      "steel"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 75,
+      "defense": 150,
+      "sp_attack": 75,
+      "sp_defense": 150,
+      "speed": 50
+    },
+    "abilities": [
+      {
+        "ja": "クリアボディ",
+        "en": "Clear Body",
+        "ko": "클리어바디",
+        "zh-Hant": "恆淨之軀",
+        "zh-Hans": "恒净之躯"
+      },
+      {
+        "ja": "ライトメタル",
+        "en": "Light Metal",
+        "ko": "라이트메탈",
+        "zh-Hant": "輕金屬",
+        "zh-Hans": "轻金属"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      5,
+      8,
+      9,
+      23,
+      25,
+      29,
+      34,
+      36,
+      38,
+      63,
+      68,
+      69,
+      70,
+      85,
+      86,
+      87,
+      89,
+      92,
+      102,
+      104,
+      111,
+      120,
+      133,
+      153,
+      156,
+      157,
+      164,
+      173,
+      174,
+      182,
+      189,
+      192,
+      199,
+      201,
+      203,
+      205,
+      207,
+      214,
+      216,
+      218,
+      219,
+      223,
+      232,
+      237,
+      240,
+      241,
+      244,
+      246,
+      249,
+      263,
+      264,
+      276,
+      280,
+      290,
+      317,
+      319,
+      328,
+      332,
+      334,
+      335,
+      351,
+      356,
+      359,
+      363,
+      374,
+      393,
+      397,
+      411,
+      416,
+      421,
+      430,
+      431,
+      442,
+      446,
+      451,
+      468,
+      484,
+      496,
+      523,
+      590,
+      612,
+      707,
+      776,
+      796,
+      798,
+      800,
+      851,
+      861,
+      912
+    ]
+  },
+  {
+    "id": 380,
+    "name": {
+      "ja": "ラティアス",
+      "en": "Latias",
+      "ko": "라티아스",
+      "zh-Hant": "拉帝亞斯",
+      "zh-Hans": "拉帝亚斯"
+    },
+    "types": [
+      "dragon",
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 90,
+      "sp_attack": 110,
+      "sp_defense": 130,
+      "speed": 110
+    },
+    "abilities": [
+      {
+        "ja": "ふゆう",
+        "en": "Levitate",
+        "ko": "부유",
+        "zh-Hant": "飄浮",
+        "zh-Hans": "飘浮"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      13,
+      15,
+      19,
+      34,
+      36,
+      38,
+      46,
+      57,
+      58,
+      60,
+      63,
+      76,
+      85,
+      86,
+      87,
+      89,
+      92,
+      93,
+      94,
+      97,
+      102,
+      104,
+      105,
+      113,
+      115,
+      127,
+      129,
+      138,
+      148,
+      149,
+      156,
+      161,
+      164,
+      173,
+      182,
+      189,
+      196,
+      200,
+      201,
+      203,
+      204,
+      207,
+      210,
+      211,
+      213,
+      214,
+      216,
+      218,
+      219,
+      225,
+      226,
+      237,
+      239,
+      240,
+      241,
+      244,
+      247,
+      248,
+      250,
+      263,
+      270,
+      271,
+      272,
+      273,
+      277,
+      287,
+      290,
+      291,
+      296,
+      311,
+      314,
+      332,
+      337,
+      343,
+      346,
+      347,
+      349,
+      351,
+      352,
+      355,
+      361,
+      363,
+      366,
+      375,
+      387,
+      389,
+      396,
+      403,
+      406,
+      412,
+      416,
+      421,
+      427,
+      428,
+      432,
+      434,
+      445,
+      447,
+      451,
+      468,
+      470,
+      473,
+      477,
+      478,
+      496,
+      500,
+      502,
+      505,
+      513,
+      514,
+      523,
+      574,
+      577,
+      590,
+      595,
+      673,
+      710,
+      784,
+      799,
+      814,
+      851,
+      886,
+      913,
+      914
+    ]
+  },
+  {
+    "id": 10062,
+    "name": {
+      "ja": "メガラティアス",
+      "en": "Mega Latias",
+      "ko": "메가라티아스",
+      "zh-Hant": "超級拉帝亞斯",
+      "zh-Hans": "超级拉帝亚斯"
+    },
+    "types": [
+      "dragon",
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 120,
+      "sp_attack": 140,
+      "sp_defense": 150,
+      "speed": 110
+    },
+    "abilities": [
+      {
+        "ja": "ふゆう",
+        "en": "Levitate",
+        "ko": "부유",
+        "zh-Hant": "飄浮",
+        "zh-Hans": "飘浮"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      13,
+      15,
+      19,
+      34,
+      38,
+      46,
+      57,
+      58,
+      60,
+      63,
+      76,
+      85,
+      86,
+      87,
+      89,
+      92,
+      93,
+      94,
+      97,
+      104,
+      105,
+      113,
+      115,
+      127,
+      129,
+      138,
+      148,
+      149,
+      156,
+      161,
+      164,
+      173,
+      182,
+      196,
+      200,
+      201,
+      203,
+      204,
+      207,
+      211,
+      213,
+      214,
+      216,
+      218,
+      219,
+      225,
+      237,
+      240,
+      241,
+      244,
+      247,
+      248,
+      250,
+      263,
+      270,
+      271,
+      272,
+      273,
+      277,
+      287,
+      290,
+      291,
+      296,
+      332,
+      337,
+      343,
+      346,
+      347,
+      351,
+      352,
+      355,
+      361,
+      366,
+      375,
+      387,
+      396,
+      403,
+      406,
+      412,
+      416,
+      421,
+      428,
+      432,
+      434,
+      447,
+      451,
+      468,
+      470,
+      473,
+      477,
+      478,
+      496,
+      500,
+      502,
+      505,
+      513,
+      514,
+      523,
+      577,
+      590,
+      595,
+      673,
+      710,
+      799,
+      814,
+      886
+    ]
+  },
+  {
+    "id": 381,
+    "name": {
+      "ja": "ラティオス",
+      "en": "Latios",
+      "ko": "라티오스",
+      "zh-Hant": "拉帝歐斯",
+      "zh-Hans": "拉帝欧斯"
+    },
+    "types": [
+      "dragon",
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 90,
+      "defense": 80,
+      "sp_attack": 130,
+      "sp_defense": 110,
+      "speed": 110
+    },
+    "abilities": [
+      {
+        "ja": "ふゆう",
+        "en": "Levitate",
+        "ko": "부유",
+        "zh-Hant": "飄浮",
+        "zh-Hans": "飘浮"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      13,
+      15,
+      19,
+      34,
+      36,
+      38,
+      46,
+      57,
+      58,
+      60,
+      63,
+      76,
+      85,
+      86,
+      87,
+      89,
+      92,
+      93,
+      94,
+      97,
+      102,
+      104,
+      105,
+      113,
+      115,
+      127,
+      129,
+      138,
+      148,
+      149,
+      156,
+      161,
+      164,
+      173,
+      182,
+      189,
+      196,
+      200,
+      201,
+      203,
+      207,
+      210,
+      211,
+      213,
+      214,
+      216,
+      218,
+      219,
+      225,
+      226,
+      237,
+      239,
+      240,
+      241,
+      244,
+      247,
+      248,
+      250,
+      262,
+      263,
+      270,
+      271,
+      273,
+      277,
+      287,
+      290,
+      291,
+      295,
+      311,
+      314,
+      332,
+      337,
+      347,
+      349,
+      351,
+      352,
+      355,
+      363,
+      366,
+      375,
+      377,
+      387,
+      396,
+      403,
+      406,
+      412,
+      416,
+      421,
+      427,
+      428,
+      432,
+      434,
+      445,
+      447,
+      451,
+      468,
+      471,
+      472,
+      473,
+      477,
+      493,
+      496,
+      500,
+      502,
+      505,
+      514,
+      523,
+      526,
+      590,
+      595,
+      673,
+      710,
+      784,
+      799,
+      812,
+      814,
+      851,
+      886,
+      913,
+      917
+    ]
+  },
+  {
+    "id": 10063,
+    "name": {
+      "ja": "メガラティオス",
+      "en": "Mega Latios",
+      "ko": "메가라티오스",
+      "zh-Hant": "超級拉帝歐斯",
+      "zh-Hans": "超级拉帝欧斯"
+    },
+    "types": [
+      "dragon",
+      "psychic"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 130,
+      "defense": 100,
+      "sp_attack": 160,
+      "sp_defense": 120,
+      "speed": 110
+    },
+    "abilities": [
+      {
+        "ja": "ふゆう",
+        "en": "Levitate",
+        "ko": "부유",
+        "zh-Hant": "飄浮",
+        "zh-Hans": "飘浮"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      13,
+      15,
+      19,
+      34,
+      38,
+      46,
+      57,
+      58,
+      60,
+      63,
+      76,
+      85,
+      86,
+      87,
+      89,
+      92,
+      93,
+      94,
+      97,
+      104,
+      105,
+      113,
+      115,
+      127,
+      129,
+      138,
+      148,
+      149,
+      156,
+      161,
+      164,
+      173,
+      182,
+      196,
+      200,
+      201,
+      203,
+      207,
+      211,
+      213,
+      214,
+      216,
+      218,
+      219,
+      225,
+      237,
+      239,
+      240,
+      241,
+      244,
+      247,
+      248,
+      250,
+      262,
+      263,
+      270,
+      271,
+      273,
+      277,
+      287,
+      290,
+      291,
+      295,
+      332,
+      337,
+      347,
+      349,
+      351,
+      352,
+      355,
+      366,
+      375,
+      377,
+      387,
+      396,
+      403,
+      406,
+      412,
+      416,
+      421,
+      428,
+      432,
+      434,
+      447,
+      451,
+      468,
+      471,
+      472,
+      473,
+      477,
+      496,
+      500,
+      502,
+      505,
+      514,
+      523,
+      526,
+      590,
+      595,
+      673,
+      710,
+      799,
+      812,
+      814,
+      886
+    ]
+  },
+  {
+    "id": 474,
+    "name": {
+      "ja": "ポリゴンＺ",
+      "en": "Porygon-Z",
+      "ko": "폴리곤Z",
+      "zh-Hant": "多邊獸Ｚ",
+      "zh-Hans": "多边兽乙型"
+    },
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 85,
+      "attack": 80,
+      "defense": 70,
+      "sp_attack": 135,
+      "sp_defense": 75,
+      "speed": 90
+    },
+    "abilities": [
+      {
+        "ja": "てきおうりょく",
+        "en": "Adaptability",
+        "ko": "적응력",
+        "zh-Hant": "適應力",
+        "zh-Hans": "适应力"
+      },
+      {
+        "ja": "ダウンロード",
+        "en": "Download",
+        "ko": "다운로드",
+        "zh-Hant": "下載",
+        "zh-Hans": "下载"
+      },
+      {
+        "ja": "アナライズ",
+        "en": "Analytic",
+        "ko": "애널라이즈",
+        "zh-Hant": "分析",
+        "zh-Hans": "分析"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      29,
+      33,
+      36,
+      38,
+      58,
+      59,
+      60,
+      63,
+      76,
+      84,
+      85,
+      86,
+      87,
+      92,
+      94,
+      97,
+      104,
+      105,
+      109,
+      111,
+      115,
+      120,
+      129,
+      130,
+      138,
+      148,
+      156,
+      160,
+      161,
+      164,
+      168,
+      173,
+      176,
+      182,
+      192,
+      196,
+      199,
+      203,
+      207,
+      209,
+      214,
+      216,
+      218,
+      220,
+      231,
+      237,
+      240,
+      241,
+      244,
+      247,
+      253,
+      263,
+      268,
+      271,
+      277,
+      278,
+      290,
+      319,
+      324,
+      332,
+      351,
+      356,
+      363,
+      373,
+      377,
+      384,
+      385,
+      387,
+      393,
+      399,
+      416,
+      417,
+      428,
+      430,
+      433,
+      435,
+      443,
+      451,
+      466,
+      472,
+      473,
+      477,
+      492,
+      496,
+      502,
+      521,
+      527,
+      590,
+      598,
+      683,
+      829,
+      851
+    ]
+  },
+  {
+    "id": 485,
+    "name": {
+      "ja": "ヒードラン",
+      "en": "Heatran",
+      "ko": "히드런",
+      "zh-Hant": "席多藍恩",
+      "zh-Hans": "席多蓝恩"
+    },
+    "types": [
+      "fire",
+      "steel"
+    ],
+    "base_stats": {
+      "hp": 91,
+      "attack": 90,
+      "defense": 106,
+      "sp_attack": 130,
+      "sp_defense": 106,
+      "speed": 77
+    },
+    "abilities": [
+      {
+        "ja": "もらいび",
+        "en": "Flash Fire",
+        "ko": "타오르는불꽃",
+        "zh-Hant": "引火",
+        "zh-Hans": "引火"
+      },
+      {
+        "ja": "ほのおのからだ",
+        "en": "Flame Body",
+        "ko": "불꽃몸",
+        "zh-Hant": "火焰之軀",
+        "zh-Hans": "火焰之躯"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      29,
+      34,
+      36,
+      43,
+      46,
+      52,
+      53,
+      63,
+      70,
+      76,
+      83,
+      89,
+      91,
+      92,
+      104,
+      120,
+      126,
+      153,
+      156,
+      157,
+      164,
+      173,
+      182,
+      184,
+      189,
+      201,
+      203,
+      207,
+      213,
+      214,
+      216,
+      218,
+      232,
+      237,
+      241,
+      242,
+      246,
+      249,
+      253,
+      257,
+      259,
+      261,
+      263,
+      267,
+      269,
+      290,
+      315,
+      317,
+      319,
+      334,
+      350,
+      363,
+      371,
+      394,
+      399,
+      406,
+      408,
+      414,
+      416,
+      424,
+      430,
+      431,
+      436,
+      442,
+      444,
+      445,
+      446,
+      450,
+      463,
+      484,
+      488,
+      496,
+      510,
+      523,
+      535,
+      590,
+      679,
+      707,
+      776,
+      796,
+      798,
+      807,
+      815,
+      851,
+      884,
+      912
+    ]
+  },
+  {
+    "id": 10311,
+    "name": {
+      "ja": "メガヒードラン",
+      "en": "Mega Heatran",
+      "ko": "메가히드런",
+      "zh-Hant": "超級席多藍恩",
+      "zh-Hans": "超级席多蓝恩"
+    },
+    "types": [
+      "fire",
+      "steel"
+    ],
+    "base_stats": {
+      "hp": 91,
+      "attack": 120,
+      "defense": 106,
+      "sp_attack": 175,
+      "sp_defense": 141,
+      "speed": 67
+    },
+    "abilities": [
+      {
+        "ja": "みずがため",
+        "en": "Water Compaction",
+        "ko": "꾸덕꾸덕굳기",
+        "zh-Hant": "遇水凝固",
+        "zh-Hans": "遇水凝固"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      34,
+      36,
+      43,
+      53,
+      63,
+      76,
+      83,
+      89,
+      91,
+      126,
+      157,
+      164,
+      182,
+      203,
+      232,
+      242,
+      246,
+      257,
+      261,
+      263,
+      269,
+      315,
+      317,
+      319,
+      334,
+      350,
+      394,
+      399,
+      406,
+      408,
+      414,
+      416,
+      424,
+      430,
+      436,
+      442,
+      444,
+      446,
+      463,
+      484,
+      488,
+      523,
+      535,
+      660,
+      679,
+      796,
+      815
+    ]
+  },
+  {
+    "id": 486,
+    "name": {
+      "ja": "レジギガス",
+      "en": "Regigigas",
+      "ko": "레지기가스",
+      "zh-Hant": "雷吉奇卡斯",
+      "zh-Hans": "雷吉奇卡斯"
+    },
+    "types": [
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 110,
+      "attack": 160,
+      "defense": 110,
+      "sp_attack": 80,
+      "sp_defense": 110,
+      "speed": 100
+    },
+    "abilities": [
+      {
+        "ja": "スロースタート",
+        "en": "Slow Start",
+        "ko": "슬로스타트",
+        "zh-Hant": "慢啟動",
+        "zh-Hans": "慢启动"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      1,
+      5,
+      7,
+      8,
+      9,
+      23,
+      25,
+      29,
+      33,
+      34,
+      38,
+      63,
+      70,
+      85,
+      86,
+      87,
+      89,
+      92,
+      104,
+      109,
+      146,
+      156,
+      157,
+      164,
+      173,
+      182,
+      189,
+      193,
+      196,
+      203,
+      207,
+      214,
+      216,
+      218,
+      219,
+      237,
+      240,
+      241,
+      244,
+      246,
+      249,
+      263,
+      264,
+      267,
+      276,
+      279,
+      280,
+      282,
+      290,
+      317,
+      332,
+      335,
+      351,
+      356,
+      359,
+      363,
+      371,
+      374,
+      397,
+      409,
+      411,
+      414,
+      416,
+      419,
+      428,
+      431,
+      442,
+      444,
+      462,
+      469,
+      479,
+      484,
+      496,
+      514,
+      523,
+      535,
+      590,
+      612,
+      663,
+      667,
+      707,
+      776,
+      805,
+      829,
+      851,
+      912
+    ]
+  },
+  {
+    "id": 615,
+    "name": {
+      "ja": "フリージオ",
+      "en": "Cryogonal",
+      "ko": "프리지오",
+      "zh-Hant": "幾何雪花",
+      "zh-Hans": "几何雪花"
+    },
+    "types": [
+      "ice"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 50,
+      "defense": 50,
+      "sp_attack": 95,
+      "sp_defense": 135,
+      "speed": 105
+    },
+    "abilities": [
+      {
+        "ja": "ふゆう",
+        "en": "Levitate",
+        "ko": "부유",
+        "zh-Hant": "飄浮",
+        "zh-Hans": "飘浮"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      20,
+      34,
+      36,
+      54,
+      58,
+      59,
+      62,
+      63,
+      76,
+      92,
+      104,
+      105,
+      109,
+      113,
+      114,
+      115,
+      120,
+      151,
+      153,
+      156,
+      159,
+      163,
+      164,
+      173,
+      182,
+      184,
+      196,
+      203,
+      207,
+      213,
+      214,
+      216,
+      218,
+      229,
+      237,
+      240,
+      246,
+      258,
+      263,
+      277,
+      282,
+      290,
+      324,
+      329,
+      333,
+      334,
+      352,
+      398,
+      400,
+      416,
+      419,
+      420,
+      430,
+      432,
+      496,
+      512,
+      524,
+      573,
+      590,
+      673,
+      694,
+      813,
+      851,
+      861,
+      883,
+      886
+    ]
+  },
+  {
+    "id": 638,
+    "name": {
+      "ja": "コバルオン",
+      "en": "Cobalion",
+      "ko": "코바르온",
+      "zh-Hant": "勾帕路翁",
+      "zh-Hans": "勾帕路翁"
+    },
+    "types": [
+      "steel",
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 91,
+      "attack": 90,
+      "defense": 129,
+      "sp_attack": 90,
+      "sp_defense": 72,
+      "speed": 108
+    },
+    "abilities": [
+      {
+        "ja": "せいぎのこころ",
+        "en": "Justified",
+        "ko": "정의의마음",
+        "zh-Hant": "正義之心",
+        "zh-Hans": "正义之心"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      14,
+      15,
+      24,
+      29,
+      34,
+      36,
+      38,
+      43,
+      46,
+      63,
+      70,
+      86,
+      92,
+      98,
+      104,
+      115,
+      129,
+      130,
+      156,
+      164,
+      173,
+      179,
+      182,
+      184,
+      201,
+      203,
+      206,
+      207,
+      214,
+      216,
+      218,
+      219,
+      224,
+      232,
+      237,
+      240,
+      241,
+      244,
+      249,
+      263,
+      269,
+      270,
+      276,
+      279,
+      280,
+      290,
+      319,
+      332,
+      334,
+      335,
+      340,
+      347,
+      368,
+      370,
+      393,
+      396,
+      397,
+      398,
+      403,
+      404,
+      410,
+      411,
+      416,
+      428,
+      430,
+      442,
+      444,
+      446,
+      468,
+      484,
+      496,
+      501,
+      514,
+      521,
+      526,
+      533,
+      590,
+      673,
+      684,
+      776,
+      796,
+      811,
+      851,
+      918
+    ]
+  },
+  {
+    "id": 639,
+    "name": {
+      "ja": "テラキオン",
+      "en": "Terrakion",
+      "ko": "테라키온",
+      "zh-Hant": "代拉基翁",
+      "zh-Hans": "代拉基翁"
+    },
+    "types": [
+      "rock",
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 91,
+      "attack": 129,
+      "defense": 90,
+      "sp_attack": 72,
+      "sp_defense": 90,
+      "speed": 108
+    },
+    "abilities": [
+      {
+        "ja": "せいぎのこころ",
+        "en": "Justified",
+        "ko": "정의의마음",
+        "zh-Hant": "正義之心",
+        "zh-Hans": "正义之心"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      14,
+      15,
+      24,
+      29,
+      34,
+      36,
+      38,
+      43,
+      46,
+      63,
+      70,
+      88,
+      89,
+      92,
+      98,
+      104,
+      115,
+      129,
+      130,
+      156,
+      157,
+      164,
+      173,
+      179,
+      182,
+      184,
+      201,
+      203,
+      206,
+      207,
+      214,
+      216,
+      218,
+      219,
+      224,
+      237,
+      244,
+      249,
+      263,
+      269,
+      270,
+      276,
+      279,
+      280,
+      290,
+      317,
+      332,
+      335,
+      347,
+      350,
+      370,
+      396,
+      397,
+      398,
+      403,
+      404,
+      411,
+      414,
+      416,
+      428,
+      442,
+      444,
+      446,
+      457,
+      479,
+      484,
+      496,
+      501,
+      514,
+      523,
+      526,
+      533,
+      590,
+      667,
+      673,
+      684,
+      707,
+      811,
+      851,
+      918
+    ]
+  },
+  {
+    "id": 640,
+    "name": {
+      "ja": "ビリジオン",
+      "en": "Virizion",
+      "ko": "비리디온",
+      "zh-Hant": "畢力吉翁",
+      "zh-Hans": "毕力吉翁"
+    },
+    "types": [
+      "grass",
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 91,
+      "attack": 90,
+      "defense": 72,
+      "sp_attack": 90,
+      "sp_defense": 129,
+      "speed": 108
+    },
+    "abilities": [
+      {
+        "ja": "せいぎのこころ",
+        "en": "Justified",
+        "ko": "정의의마음",
+        "zh-Hant": "正義之心",
+        "zh-Hans": "正义之心"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      14,
+      15,
+      24,
+      29,
+      34,
+      36,
+      38,
+      43,
+      46,
+      63,
+      70,
+      76,
+      92,
+      98,
+      104,
+      113,
+      115,
+      129,
+      130,
+      148,
+      156,
+      164,
+      173,
+      179,
+      182,
+      184,
+      202,
+      203,
+      206,
+      207,
+      214,
+      216,
+      218,
+      219,
+      224,
+      235,
+      237,
+      241,
+      244,
+      249,
+      263,
+      267,
+      269,
+      270,
+      276,
+      279,
+      280,
+      290,
+      331,
+      332,
+      334,
+      335,
+      340,
+      345,
+      347,
+      348,
+      370,
+      388,
+      396,
+      398,
+      402,
+      403,
+      404,
+      410,
+      411,
+      412,
+      416,
+      428,
+      437,
+      444,
+      446,
+      447,
+      496,
+      501,
+      514,
+      526,
+      532,
+      533,
+      590,
+      669,
+      673,
+      684,
+      803,
+      811,
+      851,
+      885,
+      918
+    ]
+  },
+  {
+    "id": 894,
+    "name": {
+      "ja": "レジエレキ",
+      "en": "Regieleki",
+      "ko": "레지에레키",
+      "zh-Hant": "雷吉艾勒奇",
+      "zh-Hans": "雷吉艾勒奇"
+    },
+    "types": [
+      "electric"
+    ],
+    "base_stats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 50,
+      "sp_attack": 100,
+      "sp_defense": 50,
+      "speed": 200
+    },
+    "abilities": [
+      {
+        "ja": "トランジスタ",
+        "en": "Transistor",
+        "ko": "트랜지스터",
+        "zh-Hant": "電晶體",
+        "zh-Hans": "电晶体"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      34,
+      36,
+      37,
+      63,
+      84,
+      85,
+      86,
+      87,
+      97,
+      103,
+      113,
+      115,
+      120,
+      129,
+      153,
+      156,
+      164,
+      173,
+      182,
+      192,
+      199,
+      203,
+      214,
+      229,
+      240,
+      245,
+      246,
+      263,
+      268,
+      340,
+      351,
+      372,
+      393,
+      416,
+      451,
+      486,
+      496,
+      512,
+      521,
+      527,
+      528,
+      598,
+      604,
+      804,
+      819,
+      851,
+      916
+    ]
+  },
+  {
+    "id": 895,
+    "name": {
+      "ja": "レジドラゴ",
+      "en": "Regidrago",
+      "ko": "레지드래고",
+      "zh-Hant": "雷吉鐸拉戈",
+      "zh-Hans": "雷吉铎拉戈"
+    },
+    "types": [
+      "dragon"
+    ],
+    "base_stats": {
+      "hp": 200,
+      "attack": 100,
+      "defense": 50,
+      "sp_attack": 100,
+      "sp_defense": 50,
+      "speed": 80
+    },
+    "abilities": [
+      {
+        "ja": "りゅうのあぎと",
+        "en": "Dragon’s Maw",
+        "ko": "용의턱",
+        "zh-Hant": "龍顎",
+        "zh-Hans": "龙颚"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      11,
+      34,
+      36,
+      37,
+      44,
+      63,
+      89,
+      113,
+      115,
+      116,
+      120,
+      129,
+      153,
+      156,
+      164,
+      173,
+      179,
+      182,
+      200,
+      203,
+      214,
+      225,
+      239,
+      242,
+      246,
+      263,
+      337,
+      349,
+      359,
+      406,
+      414,
+      416,
+      422,
+      423,
+      424,
+      434,
+      496,
+      673,
+      784,
+      799,
+      820,
+      851,
+      913
+    ]
+  },
+  {
+    "id": 945,
+    "name": {
+      "ja": "タギングル",
+      "en": "Grafaiai",
+      "ko": "태깅구르",
+      "zh-Hant": "塗標客",
+      "zh-Hans": "涂标客"
+    },
+    "types": [
+      "poison",
+      "normal"
+    ],
+    "base_stats": {
+      "hp": 63,
+      "attack": 95,
+      "defense": 65,
+      "sp_attack": 80,
+      "sp_defense": 72,
+      "speed": 110
+    },
+    "abilities": [
+      {
+        "ja": "かるわざ",
+        "en": "Unburden",
+        "ko": "곡예",
+        "zh-Hant": "輕裝",
+        "zh-Hans": "轻装"
+      },
+      {
+        "ja": "どくしゅ",
+        "en": "Poison Touch",
+        "ko": "독수",
+        "zh-Hant": "毒手",
+        "zh-Hans": "毒手"
+      },
+      {
+        "ja": "いたずらごころ",
+        "en": "Prankster",
+        "ko": "짓궂은마음",
+        "zh-Hant": "惡作劇之心",
+        "zh-Hans": "恶作剧之心"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      10,
+      13,
+      14,
+      36,
+      38,
+      43,
+      44,
+      67,
+      91,
+      92,
+      102,
+      113,
+      115,
+      118,
+      154,
+      156,
+      161,
+      162,
+      163,
+      164,
+      168,
+      182,
+      184,
+      188,
+      189,
+      203,
+      207,
+      214,
+      226,
+      227,
+      240,
+      241,
+      244,
+      260,
+      263,
+      269,
+      270,
+      282,
+      283,
+      305,
+      341,
+      342,
+      369,
+      374,
+      377,
+      390,
+      398,
+      402,
+      404,
+      415,
+      416,
+      417,
+      421,
+      441,
+      474,
+      482,
+      490,
+      491,
+      492,
+      512,
+      575,
+      660,
+      675,
+      806,
+      851,
+      867,
+      884,
+      885
+    ]
+  },
+  {
+    "id": 973,
+    "name": {
+      "ja": "カラミンゴ",
+      "en": "Flamigo",
+      "ko": "꼬이밍고",
+      "zh-Hant": "纏紅鶴",
+      "zh-Hans": "缠红鹤"
+    },
+    "types": [
+      "flying",
+      "fighting"
+    ],
+    "base_stats": {
+      "hp": 82,
+      "attack": 115,
+      "defense": 74,
+      "sp_attack": 75,
+      "sp_defense": 64,
+      "speed": 90
+    },
+    "abilities": [
+      {
+        "ja": "きもったま",
+        "en": "Scrappy",
+        "ko": "배짱",
+        "zh-Hant": "膽量",
+        "zh-Hans": "胆量"
+      },
+      {
+        "ja": "ちどりあし",
+        "en": "Tangled Feet",
+        "ko": "갈지자걸음",
+        "zh-Hant": "蹣跚",
+        "zh-Hans": "蹒跚"
+      },
+      {
+        "ja": "きょうえん",
+        "en": "Costar",
+        "ko": "협연",
+        "zh-Hant": "同台共演",
+        "zh-Hans": "同台共演"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      14,
+      17,
+      18,
+      19,
+      24,
+      25,
+      36,
+      63,
+      64,
+      67,
+      97,
+      102,
+      104,
+      116,
+      127,
+      143,
+      156,
+      164,
+      168,
+      179,
+      182,
+      197,
+      203,
+      214,
+      244,
+      249,
+      263,
+      269,
+      280,
+      282,
+      283,
+      297,
+      314,
+      332,
+      339,
+      352,
+      355,
+      364,
+      366,
+      369,
+      370,
+      371,
+      374,
+      383,
+      403,
+      413,
+      416,
+      469,
+      490,
+      501,
+      512,
+      542,
+      675,
+      679,
+      693,
+      710,
+      813,
+      814,
+      851,
+      884,
+      886,
+      918
+    ]
+  },
+  {
+    "id": 977,
+    "name": {
+      "ja": "ヘイラッシャ",
+      "en": "Dondozo",
+      "ko": "어써러셔",
+      "zh-Hant": "吃吼霸",
+      "zh-Hans": "吃吼霸"
+    },
+    "types": [
+      "water"
+    ],
+    "base_stats": {
+      "hp": 150,
+      "attack": 100,
+      "defense": 115,
+      "sp_attack": 65,
+      "sp_defense": 65,
+      "speed": 35
+    },
+    "abilities": [
+      {
+        "ja": "てんねん",
+        "en": "Unaware",
+        "ko": "천진",
+        "zh-Hant": "純樸",
+        "zh-Hans": "纯朴"
+      },
+      {
+        "ja": "どんかん",
+        "en": "Oblivious",
+        "ko": "둔감",
+        "zh-Hant": "遲鈍",
+        "zh-Hans": "迟钝"
+      },
+      {
+        "ja": "みずのベール",
+        "en": "Water Veil",
+        "ko": "수의베일",
+        "zh-Hant": "水幕",
+        "zh-Hans": "水幕"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      33,
+      34,
+      36,
+      37,
+      38,
+      48,
+      55,
+      56,
+      57,
+      63,
+      89,
+      90,
+      122,
+      127,
+      156,
+      157,
+      164,
+      174,
+      175,
+      182,
+      184,
+      200,
+      203,
+      214,
+      231,
+      240,
+      242,
+      250,
+      263,
+      281,
+      291,
+      321,
+      330,
+      341,
+      352,
+      401,
+      416,
+      419,
+      423,
+      428,
+      484,
+      487,
+      523,
+      568,
+      707,
+      710,
+      776,
+      834,
+      851,
+      856,
+      886
+    ]
+  },
+  {
+    "id": 978,
+    "name": {
+      "ja": "シャリタツ",
+      "en": "Tatsugiri",
+      "ko": "싸리용",
+      "zh-Hant": "米立龍",
+      "zh-Hans": "米立龙"
+    },
+    "types": [
+      "dragon",
+      "water"
+    ],
+    "base_stats": {
+      "hp": 68,
+      "attack": 50,
+      "defense": 60,
+      "sp_attack": 120,
+      "sp_defense": 95,
+      "speed": 82
+    },
+    "abilities": [
+      {
+        "ja": "しれいとう",
+        "en": "Commander",
+        "ko": "사령탑",
+        "zh-Hant": "發號施令",
+        "zh-Hans": "发号施令"
+      },
+      {
+        "ja": "よびみず",
+        "en": "Storm Drain",
+        "ko": "마중물",
+        "zh-Hant": "引水",
+        "zh-Hans": "引水"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      13,
+      36,
+      55,
+      56,
+      57,
+      58,
+      63,
+      68,
+      102,
+      106,
+      127,
+      150,
+      156,
+      164,
+      182,
+      196,
+      200,
+      203,
+      214,
+      226,
+      229,
+      240,
+      243,
+      246,
+      250,
+      262,
+      263,
+      269,
+      270,
+      330,
+      341,
+      347,
+      349,
+      352,
+      399,
+      406,
+      407,
+      416,
+      417,
+      434,
+      487,
+      503,
+      679,
+      812,
+      813,
+      851,
+      886,
+      913
+    ]
+  },
+  {
+    "id": 10322,
+    "name": {
+      "ja": "メガシャリタツ",
+      "en": "Mega Tatsugiri",
+      "ko": "메가싸리용",
+      "zh-Hant": "超級米立龍",
+      "zh-Hans": "超级米立龙"
+    },
+    "types": [
+      "dragon",
+      "water"
+    ],
+    "base_stats": {
+      "hp": 68,
+      "attack": 65,
+      "defense": 90,
+      "sp_attack": 135,
+      "sp_defense": 125,
+      "speed": 92
+    },
+    "abilities": [
+      {
+        "ja": "special-order",
+        "en": "Special Order",
+        "ko": "Special Order",
+        "zh-Hant": "Special Order",
+        "zh-Hans": "Special Order"
+      }
+    ],
+    "regulations": [
+      "M-D"
+    ],
+    "learnable_moves": [
+      13,
+      55,
+      56,
+      57,
+      58,
+      63,
+      102,
+      106,
+      127,
+      150,
+      164,
+      182,
+      196,
+      200,
+      203,
+      246,
+      250,
+      263,
+      269,
+      330,
+      341,
+      347,
+      352,
+      399,
+      406,
+      407,
+      416,
+      417,
+      434,
+      503,
+      812,
+      813,
+      886
     ]
   }
 ]

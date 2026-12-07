@@ -39,6 +39,13 @@ describe('Pokemon Common Data Utilities', () => {
     expect(megaStoneMap.メガセグレイブ.ja).toBe('セグレイブナイト');
     expect(megaStoneMap.メガボーマンダ.ja).toBe('ボーマンダナイト');
   });
+
+  it('should map new M-D mega evolutions to mega stones correctly', () => {
+    expect(megaStoneMap.メガラティアス.ja).toBe('ラティアスナイト');
+    expect(megaStoneMap.メガラティオス.ja).toBe('ラティオスナイト');
+    expect(megaStoneMap.メガヒードラン.ja).toBe('ヒードラナイト');
+    expect(megaStoneMap.メガシャリタツ.ja).toBe('シャリタツナイト');
+  });
 });
 
 describe('Master Data Integrity for Rotom forms, Regulation M-C, and Items', async () => {
@@ -244,4 +251,88 @@ describe('EV Normalization and Limits (Max 32 per stat, Max 66 total)', async ()
     expect(normalized.attack).toBe(32);
   });
 });
+
+describe('Master Data Integrity for Regulation M-D', async () => {
+  const regulations = await import('../../public/data/regulations.json');
+  const pokemonMaster = await import(
+    '../../public/data/pokemon_master.json'
+  );
+  const itemsMaster = await import('../../public/data/items_master.json');
+
+  it('should include Regulation M-D in regulations.json', () => {
+    const mdReg = regulations.default.find(
+      (r: { id: string; name: { ja: string; en: string } }) => r.id === 'M-D'
+    );
+    expect(mdReg).toBeDefined();
+    expect(mdReg?.name.ja).toBe('レギュレーションM-D');
+    expect(mdReg?.name.en).toBe('Regulation M-D');
+  });
+
+  it('should include M-D added Pokemon and Mega Evolutions with proper regulation flags', () => {
+    const list = pokemonMaster.default as PokemonMaster[];
+    const expectedNewNames = [
+      'ブーピッグ',
+      'フライゴン',
+      'ラティアス',
+      'メガラティアス',
+      'ラティオス',
+      'メガラティオス',
+      'ポリゴンＺ',
+      'ヒードラン',
+      'メガヒードラン',
+      'レジギガス',
+      'レジエレキ',
+      'レジドラゴ',
+      'ヘイラッシャ',
+      'シャリタツ',
+      'メガシャリタツ',
+    ];
+    for (const name of expectedNewNames) {
+      const p = list.find((poke) => poke.name.ja === name);
+      expect(p, `${name} should exist in pokemon master`).toBeDefined();
+      expect(p?.regulations).toContain('M-D');
+      expect(p?.regulations).not.toContain('M-C');
+      expect(p?.learnable_moves.length).toBeGreaterThan(0);
+    }
+
+    // Existing M-C pokemon should also include M-D
+    const pikachu = list.find((poke) => poke.id === 25);
+    expect(pikachu?.regulations).toContain('M-D');
+  });
+
+  it('should include M-D Mega Stones in items_master.json', () => {
+    const items = itemsMaster.default as ItemMaster[];
+    for (const stoneName of [
+      'ラティアスナイト',
+      'ラティオスナイト',
+      'ヒードラナイト',
+      'シャリタツナイト',
+    ]) {
+      const found = items.find((i) => i.name.ja === stoneName);
+      expect(found, `${stoneName} should exist in items_master.json`).toBeDefined();
+    }
+  });
+
+  it('should include M-D newly unlocked held items in items_master.json', () => {
+    const items = itemsMaster.default as ItemMaster[];
+    for (const itemName of [
+      'こだわりハチマキ',
+      'どくどくだま',
+      'かえんだま',
+      'こだわりメガネ',
+      'じゃくてんほけん',
+      'とつげきチョッキ',
+      'ビビリだま',
+      'ものまねハーブ',
+    ]) {
+      const found = items.find((i) => i.name.ja === itemName);
+      expect(found, `${itemName} should exist in items_master.json`).toBeDefined();
+      expect(found?.name.en).toBeTruthy();
+      expect(found?.name.ko).toBeTruthy();
+      expect(found?.name['zh-Hant']).toBeTruthy();
+      expect(found?.name['zh-Hans']).toBeTruthy();
+    }
+  });
+});
+
 

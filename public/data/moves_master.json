@@ -10363,5 +10363,185 @@
     "power": 0,
     "accuracy": 100,
     "pp": 10
+  },
+  {
+    "id": 49,
+    "name": {
+      "ja": "ソニックブーム",
+      "en": "Sonic Boom",
+      "ko": "소닉붐",
+      "zh-Hant": "音爆",
+      "zh-Hans": "音爆"
+    },
+    "type": "normal",
+    "category": "special",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 20
+  },
+  {
+    "id": 160,
+    "name": {
+      "ja": "テクスチャー",
+      "en": "Conversion",
+      "ko": "텍스처",
+      "zh-Hant": "紋理",
+      "zh-Hans": "纹理"
+    },
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 30
+  },
+  {
+    "id": 176,
+    "name": {
+      "ja": "テクスチャー２",
+      "en": "Conversion 2",
+      "ko": "텍스처2",
+      "zh-Hant": "紋理２",
+      "zh-Hans": "纹理２"
+    },
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 30
+  },
+  {
+    "id": 296,
+    "name": {
+      "ja": "ミストボール",
+      "en": "Mist Ball",
+      "ko": "미스트볼",
+      "zh-Hant": "薄霧球",
+      "zh-Hans": "薄雾球"
+    },
+    "type": "psychic",
+    "category": "special",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 5
+  },
+  {
+    "id": 295,
+    "name": {
+      "ja": "ラスターパージ",
+      "en": "Luster Purge",
+      "ko": "러스터퍼지",
+      "zh-Hant": "潔淨光芒",
+      "zh-Hans": "洁净光芒"
+    },
+    "type": "psychic",
+    "category": "special",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 5
+  },
+  {
+    "id": 443,
+    "name": {
+      "ja": "マグネットボム",
+      "en": "Magnet Bomb",
+      "ko": "마그넷봄",
+      "zh-Hant": "磁鐵炸彈",
+      "zh-Hans": "磁铁炸弹"
+    },
+    "type": "steel",
+    "category": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 20
+  },
+  {
+    "id": 463,
+    "name": {
+      "ja": "マグマストーム",
+      "en": "Magma Storm",
+      "ko": "마그마스톰",
+      "zh-Hant": "熔岩風暴",
+      "zh-Hans": "熔岩风暴"
+    },
+    "type": "fire",
+    "category": "special",
+    "power": 100,
+    "accuracy": 75,
+    "pp": 5
+  },
+  {
+    "id": 462,
+    "name": {
+      "ja": "にぎりつぶす",
+      "en": "Crush Grip",
+      "ko": "묵사발",
+      "zh-Hant": "捏碎",
+      "zh-Hans": "捏碎"
+    },
+    "type": "normal",
+    "category": "physical",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 5
+  },
+  {
+    "id": 819,
+    "name": {
+      "ja": "サンダープリズン",
+      "en": "Thunder Cage",
+      "ko": "썬더프리즌",
+      "zh-Hant": "雷電囚籠",
+      "zh-Hans": "雷电囚笼"
+    },
+    "type": "electric",
+    "category": "special",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15
+  },
+  {
+    "id": 820,
+    "name": {
+      "ja": "ドラゴンエナジー",
+      "en": "Dragon Energy",
+      "ko": "드래곤에너지",
+      "zh-Hant": "巨龍威能",
+      "zh-Hans": "巨龙威能"
+    },
+    "type": "dragon",
+    "category": "special",
+    "power": 150,
+    "accuracy": 100,
+    "pp": 5
+  },
+  {
+    "id": 867,
+    "name": {
+      "ja": "うつしえ",
+      "en": "Doodle",
+      "ko": "배껴그리기",
+      "zh-Hant": "描繪",
+      "zh-Hans": "描绘"
+    },
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 10
+  },
+  {
+    "id": 856,
+    "name": {
+      "ja": "いっちょうあがり",
+      "en": "Order Up",
+      "ko": "한판내기",
+      "zh-Hant": "上菜",
+      "zh-Hans": "上菜"
+    },
+    "type": "dragon",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10
   }
 ]

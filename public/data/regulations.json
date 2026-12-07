@@ -28,5 +28,15 @@
       "zh-Hant": "規則 M-C",
       "zh-Hans": "规则 M-C"
     }
+  },
+  {
+    "id": "M-D",
+    "name": {
+      "ja": "レギュレーションM-D",
+      "en": "Regulation M-D",
+      "ko": "레귤레이션 M-D",
+      "zh-Hant": "規則 M-D",
+      "zh-Hans": "规则 M-D"
+    }
   }
 ]

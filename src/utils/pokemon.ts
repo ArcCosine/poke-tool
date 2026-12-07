@@ -503,6 +503,20 @@ export const megaStoneMap: Record<string, Record<Language, string>> = {
     'zh-Hant': '戟脊龍進化石',
     'zh-Hans': '戟脊龙进化石',
   },
+  メガヒードラン: {
+    ja: 'ヒードラナイト',
+    en: 'Heatranite',
+    ko: '히드런나이트',
+    'zh-Hant': '席多藍恩進化石',
+    'zh-Hans': '席多蓝恩进化石',
+  },
+  メガシャリタツ: {
+    ja: 'シャリタツナイト',
+    en: 'Tatsugirinite',
+    ko: '싸리용나이트',
+    'zh-Hant': '米立龍進化石',
+    'zh-Hans': '米立龙进化石',
+  },
 };
 
 export const MAX_TOTAL_EVS = 66;
